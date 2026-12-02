@@ -29,7 +29,7 @@ pipeline {
       steps {
         sh '''
           pip install --extra-index-url https://test.pypi.org/simple/ --upgrade boman-cli-uat
-          boman-cli-uat -a run -u https://qa.boman.ai -at 9e7da631-1418-4b41-9a60-706b428b7c9d -ct b93b0db3-ed63-4dac-85c4-19d7b99d716e
+          boman-cli-uat -a run -u https://qa.boman.ai -at 9e7da631-1418-4b41-9a60-706b428b7c9d -ct b93b0db3-ed63-4dac-85c4-19d7b99d716e -std True -nrm True
         '''
       }
     }
