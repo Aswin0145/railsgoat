@@ -28,7 +28,7 @@ pipeline {
     stage('Bomanai QA') {
       steps {
         sh '''
-          boman-cli -a run -at bf4f903c-7d61-4be0-afe9-9c2a5dfaed38 -ct 41bb9111-e57f-43d9-aa15-8c2e751ddb36 -std True -nrm True
+          /opt/boman-env/bin/boman-cli -a run -at bf4f903c-7d61-4be0-afe9-9c2a5dfaed38 -ct 41bb9111-e57f-43d9-aa15-8c2e751ddb36 -std True -nrm True
         '''
       }
     }
