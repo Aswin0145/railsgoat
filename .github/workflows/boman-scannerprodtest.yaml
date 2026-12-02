@@ -31,5 +31,5 @@ jobs:
           USER: ${{ secrets.CUSTOMER_TOKEN }}
         # run: sudo boman-cli-uat -a run -u https://qa.boman.ai -at "$APP" -ct "$USER"
         # run: sudo boman-cli -a run -at "$APP" -ct "$USER"
-        run: sudo boman-cli -a run -at e4b44fb1-f1a5-493c-8ef5-6b724731d215 -ct "41bb9111-e57f-43d9-aa15-8c2e751ddb36" -nes True
+        run: sudo boman-cli -a run -at e4b44fb1-f1a5-493c-8ef5-6b724731d215 -ct "41bb9111-e57f-43d9-aa15-8c2e751ddb36"
         # run: sudo boman-cli -a run -config boman-prod.yaml
